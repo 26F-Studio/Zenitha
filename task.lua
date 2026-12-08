@@ -142,6 +142,9 @@ function TASK.clear()
     end
 end
 
+---Alias for coroutine.yield
+TASK.yield=coroutine.yield
+
 ---Yield for some times
 ---@param count number
 function TASK.yieldN(count)
