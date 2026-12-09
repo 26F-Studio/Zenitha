@@ -123,7 +123,7 @@ end
 ---Note: crash on any error
 ---@param data any
 ---@param path string
----@param args? string | '-json' | '-luaon' | '-expand'
+---@param args? string | '-luaon' | '-json' | '-string' | '-expand'
 function FILE.save(data,path,args)
     if not args then args='' end
 
